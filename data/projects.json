@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "samplealex01",
+      "name": "Alex",
+      "created_at": "2026-06-13T00:00:00+00:00",
+      "role": "admin",
+      "projects": [
+        {
+          "id": "sampleproj01",
+          "name": "CLI Tool",
+          "created_at": "2026-06-13T00:00:00+00:00",
+          "owner": "Alex",
+          "description": "Sample project for the summative lab.",
+          "tasks": [
+            {
+              "id": "sampletask01",
+              "name": "Implement add-task",
+              "created_at": "2026-06-13T00:00:00+00:00",
+              "contributors": [
+                "Alex"
+              ],
+              "complete": false,
+              "description": "Create the command and persist it to JSON."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
